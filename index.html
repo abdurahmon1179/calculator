@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        button:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 flex items-center justify-center min-h-screen">
+
+    <div class="calculator bg-black p-6 rounded-3xl shadow-2xl border border-gray-800 w-80">
+        
+        <input readonly 
+            class="el-js-input w-full bg-transparent text-white text-5xl text-right mb-6 px-2 py-4 outline-none font-light"
+            placeholder="0">
+
+        <div class="grid grid-cols-4 gap-3">
+            <button onclick="clearDisplay()" class="col-span-2 bg-gray-400 hover:bg-gray-300 text-black font-bold py-4 rounded-full transition-all cursor-pointer">C</button>
+            <button onclick="appendToDisplay('/')" class="bg-orange-500 hover:bg-orange-400 text-white font-bold py-4 rounded-full transition-all cursor-pointer">/</button>
+            <button onclick="appendToDisplay('*')" class="bg-orange-500 hover:bg-orange-400 text-white font-bold py-4 rounded-full transition-all cursor-pointer">×</button>
+
+            <button onclick="appendToDisplay('7')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">7</button>
+            <button onclick="appendToDisplay('8')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">8</button>
+            <button onclick="appendToDisplay('9')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">9</button>
+            <button onclick="appendToDisplay('-')" class="bg-orange-500 hover:bg-orange-400 text-white font-bold py-4 rounded-full transition-all cursor-pointer">-</button>
+ 
+            <button onclick="appendToDisplay('4')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">4</button>
+            <button onclick="appendToDisplay('5')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">5</button>
+            <button onclick="appendToDisplay('6')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">6</button>
+            <button onclick="appendToDisplay('+')" class="bg-orange-500 hover:bg-orange-400 text-white font-bold py-4 rounded-full transition-all cursor-pointer">+</button>
+
+            <button onclick="appendToDisplay('1')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">1</button>
+            <button onclick="appendToDisplay('2')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">2</button>
+            <button onclick="appendToDisplay('3')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">3</button>
+            
+            <button onclick="calculate()" class="bg-orange-500 hover:bg-orange-400 text-white font-bold py-4 rounded-full transition-all cursor-pointer">=</button>
+
+            <button onclick="appendToDisplay('0')" class="col-span-2 bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full text-left pl-8 transition-all cursor-pointer">0</button>
+            <button onclick="appendToDisplay('.')" class="bg-zinc-800 hover:bg-zinc-700 text-white text-xl font-medium py-4 rounded-full transition-all cursor-pointer">.</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjs/lib/browser/math.js"></script>
+</body>
+</html>
